@@ -1,5 +1,5 @@
 {
- "generated_at": 1795932010,
+ "generated_at": 1795935610,
  "tlp": "tlp:clear",
  "count": 86,
  "rows": [
@@ -1390,7 +1390,7 @@
    "registrable_domain_defanged": "raan[.]click",
    "first_seen": 1793865102,
    "last_seen": 1793865102,
-   "state": "reported",
+   "state": "down",
    "target_alias": "Slate E-Wallet",
    "target_sector": "ewallet",
    "vector": "qr",
@@ -1398,8 +1398,8 @@
    "registrar": "Dynadot, LLC (IANA 472)",
    "asn": "AS13335",
    "country": "",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1795932112,
+   "hours_to_takedown": 854.9,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
