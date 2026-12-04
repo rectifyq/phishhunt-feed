@@ -1,5 +1,5 @@
 {
- "generated_at": 1796389210,
+ "generated_at": 1796392810,
  "tlp": "tlp:clear",
  "count": 96,
  "rows": [
@@ -30,7 +30,7 @@
    "registrable_domain_defanged": "maxis-r[.]biz[.]id",
    "first_seen": 1796364265,
    "last_seen": 1796364265,
-   "state": "validated",
+   "state": "enriched",
    "target_alias": "",
    "target_sector": "",
    "vector": "other",
