@@ -1,5 +1,5 @@
 {
- "generated_at": 1796364010,
+ "generated_at": 1796367610,
  "tlp": "tlp:clear",
  "count": 94,
  "rows": [
@@ -450,7 +450,7 @@
    "registrable_domain_defanged": "strfasa2semak[.]com",
    "first_seen": 1796264135,
    "last_seen": 1796264135,
-   "state": "enriched",
+   "state": "down",
    "target_alias": "",
    "target_sector": "",
    "vector": "other",
@@ -458,8 +458,8 @@
    "registrar": "CV. Jogjacamp (IANA 1478)",
    "asn": "AS141995",
    "country": "SG",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1796364047,
+   "hours_to_takedown": 27.8,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
