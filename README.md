@@ -3,7 +3,7 @@
 Defanged phishing indicators observed by the Malaysian PhishHunt community. Every URL is defanged (`hxxps://`, `[.]`);
 `url_sha256` is the hash of the scheme-less canonical form so you can deduplicate without ever refanging.
 
-Cases in corpus: **863** · regenerated 2026-12-03T18:00:29.000Z · TLP:CLEAR
+Cases in corpus: **865** · regenerated 2026-12-04T00:01:11.000Z · TLP:CLEAR
 
 | File | Content |
 |---|---|
