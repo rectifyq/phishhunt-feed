@@ -1,5 +1,5 @@
 {
- "generated_at": 1796472010,
+ "generated_at": 1796475610,
  "tlp": "tlp:clear",
  "count": 92,
  "rows": [
@@ -390,7 +390,7 @@
    "registrable_domain_defanged": "maxis-w[.]biz[.]id",
    "first_seen": 1796313065,
    "last_seen": 1796313065,
-   "state": "validated",
+   "state": "down",
    "target_alias": "",
    "target_sector": "",
    "vector": "other",
@@ -398,8 +398,8 @@
    "registrar": "PT Jagoan Hosting Indonesia (IANA 1)",
    "asn": "AS13335",
    "country": "",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1796472074,
+   "hours_to_takedown": 44.2,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
@@ -770,7 +770,7 @@
    "registrable_domain_defanged": "my-ns[.]com",
    "first_seen": 1794882944,
    "last_seen": 1794882999,
-   "state": "reported",
+   "state": "down",
    "target_alias": "",
    "target_sector": "",
    "vector": "qr",
@@ -778,8 +778,8 @@
    "registrar": "NameSilo, LLC (IANA 1479)",
    "asn": "AS214882",
    "country": "ID",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1796472164,
+   "hours_to_takedown": 441.5,
    "tags_fixed": "evasion:fragment-key",
    "tlp": "tlp:clear"
   },
