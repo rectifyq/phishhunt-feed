@@ -1,5 +1,5 @@
 {
- "generated_at": 1796493629,
+ "generated_at": 1796497210,
  "tlp": "tlp:clear",
  "count": 95,
  "rows": [
@@ -390,7 +390,7 @@
    "registrable_domain_defanged": "maxis-ki[.]eu[.]cc",
    "first_seen": 1796313143,
    "last_seen": 1796313143,
-   "state": "validated",
+   "state": "down",
    "target_alias": "",
    "target_sector": "",
    "vector": "other",
@@ -398,8 +398,8 @@
    "registrar": "",
    "asn": "AS13335",
    "country": "",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1796493629,
+   "hours_to_takedown": 50.1,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
