@@ -1,7 +1,7 @@
 {
- "generated_at": 1796659210,
+ "generated_at": 1796662810,
  "tlp": "tlp:clear",
- "count": 87,
+ "count": 86,
  "rows": [
   {
    "case_id": "PH-2026-01116",
@@ -1340,26 +1340,6 @@
    "country": "ID",
    "taken_down_at": 1795219297,
    "hours_to_takedown": 418.2,
-   "tags_fixed": "evasion:fragment-key",
-   "tlp": "tlp:clear"
-  },
-  {
-   "case_id": "PH-2026-00993",
-   "url_defanged": "hxxps://likegourl[.]online/ClaimTouchNGo12",
-   "url_sha256": "748b328b1509d343a83cac95f4b91e4d9fb45e558b2d511bf93f2b9488f88e0f",
-   "registrable_domain_defanged": "likegourl[.]online",
-   "first_seen": 1794068778,
-   "last_seen": 1795332157,
-   "state": "down",
-   "target_alias": "Slate E-Wallet",
-   "target_sector": "ewallet",
-   "vector": "telegram",
-   "kit_family": "",
-   "registrar": "NameCheap, Inc. (IANA 1068)",
-   "asn": "AS136052",
-   "country": "ID",
-   "taken_down_at": 1795845646,
-   "hours_to_takedown": 702.1,
    "tags_fixed": "evasion:fragment-key",
    "tlp": "tlp:clear"
   },
