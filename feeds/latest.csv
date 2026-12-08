@@ -1,4 +1,6 @@
 case_id,url_defanged,url_sha256,registrable_domain_defanged,first_seen,last_seen,state,target_alias,target_sector,vector,kit_family,registrar,asn,country,taken_down_at,hours_to_takedown,tags_fixed,tlp
+PH-2026-01128,hxxps://kuponnku[.]web[.]id/Layanan-BRImo.php,5e8242bc2a811fc2af4c63ebe98d26f90eadd32852c54e389e2a6715cfbcb28c,kuponnku[.]web[.]id,1796657552,1796657552,validated,,,other,,PT JC Indonesia (IANA 1),AS13335,,,,,tlp:clear
+PH-2026-01126,hxxps://kupponkuu[.]web[.]id/Layanan-BRImo.php,1f0d51a92ba3f597f2b96fbcc032814e7c36411cee59a56fe589f34f17f1d9d0,kupponkuu[.]web[.]id,1796657243,1796657243,validated,,,other,,PT JC Indonesia (IANA 1),AS13335,,,,,tlp:clear
 PH-2026-01123,hxxps://maxis-a[.]web[.]id/max,48ae364b14fdf24c9472ac8a1f14b605c534c344c58f3a56c0de07583b235f6f,maxis-a[.]web[.]id,1796646441,1796646441,validated,,,other,,PT Jagoan Hosting Indonesia (IANA 1),AS13335,,,,,tlp:clear
 PH-2026-01124,hxxps://maxis-a[.]biz[.]id/max,fc240f9a74fa477524b8f5b74ab089f46060034d9a97f8b74d5762492f4fd8f6,maxis-a[.]biz[.]id,1796646441,1796646441,validated,,,other,,PT Jagoan Hosting Indonesia (IANA 1),AS13335,,,,,tlp:clear
 PH-2026-01116,hxxps://maxis-y[.]biz[.]id/max,38d4021885b1fcf28514f5a3350bc5aac5a22a9250e8672130a255d123eaafda,maxis-y[.]biz[.]id,1796450810,1796450810,down,,,other,,PT Jagoan Hosting Indonesia (IANA 1),AS13335,,1796623215,47.9,,tlp:clear
