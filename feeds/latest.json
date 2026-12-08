@@ -1,5 +1,5 @@
 {
- "generated_at": 1796756410,
+ "generated_at": 1796760010,
  "tlp": "tlp:clear",
  "count": 91,
  "rows": [
@@ -30,7 +30,7 @@
    "registrable_domain_defanged": "kuponnku[.]web[.]id",
    "first_seen": 1796657552,
    "last_seen": 1796657552,
-   "state": "validated",
+   "state": "enriched",
    "target_alias": "",
    "target_sector": "",
    "vector": "other",
