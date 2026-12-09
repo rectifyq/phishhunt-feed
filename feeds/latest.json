@@ -1,5 +1,5 @@
 {
- "generated_at": 1796839210,
+ "generated_at": 1796842810,
  "tlp": "tlp:clear",
  "count": 90,
  "rows": [
@@ -50,7 +50,7 @@
    "registrable_domain_defanged": "maxis-a[.]shop",
    "first_seen": 1796657243,
    "last_seen": 1796657432,
-   "state": "validated",
+   "state": "down",
    "target_alias": "",
    "target_sector": "",
    "vector": "other",
@@ -58,8 +58,8 @@
    "registrar": "",
    "asn": "AS13335",
    "country": "",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1796839217,
+   "hours_to_takedown": 50.5,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
