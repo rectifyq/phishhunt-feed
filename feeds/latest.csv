@@ -1,6 +1,6 @@
 case_id,url_defanged,url_sha256,registrable_domain_defanged,first_seen,last_seen,state,target_alias,target_sector,vector,kit_family,registrar,asn,country,taken_down_at,hours_to_takedown,tags_fixed,tlp
 PH-2026-01129,hxxps://maxis-yes[.]one/max,0f5b61c5164e782a3bb86c87d6e3673de5214441bb2c2d0e6f09d83207835445,maxis-yes[.]one,1796744567,1796744567,validated,,,other,,Gname.com Pte. Ltd. (IANA 1923),AS13335,,,,,tlp:clear
-PH-2026-01128,hxxps://kuponnku[.]web[.]id/Layanan-BRImo.php,5e8242bc2a811fc2af4c63ebe98d26f90eadd32852c54e389e2a6715cfbcb28c,kuponnku[.]web[.]id,1796657552,1796657552,enriched,,,other,,PT JC Indonesia (IANA 1),AS13335,,,,,tlp:clear
+PH-2026-01128,hxxps://kuponnku[.]web[.]id/Layanan-BRImo.php,5e8242bc2a811fc2af4c63ebe98d26f90eadd32852c54e389e2a6715cfbcb28c,kuponnku[.]web[.]id,1796657552,1796657552,down,,,other,,PT JC Indonesia (IANA 1),AS13335,,1796774496,32.5,,tlp:clear
 PH-2026-01125,hxxps://maxis-a[.]shop/max,7601f19bc3bbbcb117132339d31073ca1e30ec214024e497b06b4ddfb8142d1c,maxis-a[.]shop,1796657243,1796657432,validated,,,other,,,AS13335,,,,,tlp:clear
 PH-2026-01126,hxxps://kupponkuu[.]web[.]id/Layanan-BRImo.php,1f0d51a92ba3f597f2b96fbcc032814e7c36411cee59a56fe589f34f17f1d9d0,kupponkuu[.]web[.]id,1796657243,1796657243,validated,,,other,,PT JC Indonesia (IANA 1),AS13335,,,,,tlp:clear
 PH-2026-01123,hxxps://maxis-a[.]web[.]id/max,48ae364b14fdf24c9472ac8a1f14b605c534c344c58f3a56c0de07583b235f6f,maxis-a[.]web[.]id,1796646441,1796646441,validated,,,other,,PT Jagoan Hosting Indonesia (IANA 1),AS13335,,,,,tlp:clear
