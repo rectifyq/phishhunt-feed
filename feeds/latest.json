@@ -1,5 +1,5 @@
 {
- "generated_at": 1796925629,
+ "generated_at": 1796929210,
  "tlp": "tlp:clear",
  "count": 90,
  "rows": [
@@ -1650,7 +1650,7 @@
    "registrable_domain_defanged": "rewardh5[.]web[.]id",
    "first_seen": 1796272725,
    "last_seen": 1796272725,
-   "state": "reported",
+   "state": "down",
    "target_alias": "Slate E-Wallet",
    "target_sector": "ewallet",
    "vector": "other",
@@ -1658,8 +1658,8 @@
    "registrar": "PT Registrasi Neva Angkasa (IANA 1)",
    "asn": "AS214882",
    "country": "ID",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1796925710,
+   "hours_to_takedown": 1080.2,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
