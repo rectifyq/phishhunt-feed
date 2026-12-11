@@ -1,7 +1,7 @@
 {
- "generated_at": 1796979610,
+ "generated_at": 1796983210,
  "tlp": "tlp:clear",
- "count": 90,
+ "count": 89,
  "rows": [
   {
    "case_id": "PH-2026-01129",
@@ -1421,26 +1421,6 @@
    "taken_down_at": 1795413624,
    "hours_to_takedown": 431.3,
    "tags_fixed": "",
-   "tlp": "tlp:clear"
-  },
-  {
-   "case_id": "PH-2026-01020",
-   "url_defanged": "hxxps://tngdigital[.]w-my[.]me/portal",
-   "url_sha256": "3326807914fbe4586afed384539a2f1d567fdbc0b82e71a3d5ffce3b50fde29d",
-   "registrable_domain_defanged": "w-my[.]me",
-   "first_seen": 1794388843,
-   "last_seen": 1794411745,
-   "state": "down",
-   "target_alias": "Slate E-Wallet",
-   "target_sector": "ewallet",
-   "vector": "qr",
-   "kit_family": "",
-   "registrar": "",
-   "asn": "AS55688",
-   "country": "ID",
-   "taken_down_at": 1795219297,
-   "hours_to_takedown": 418.2,
-   "tags_fixed": "evasion:fragment-key",
    "tlp": "tlp:clear"
   },
   {
