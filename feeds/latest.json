@@ -1,5 +1,5 @@
 {
- "generated_at": 1796947210,
+ "generated_at": 1796950810,
  "tlp": "tlp:clear",
  "count": 90,
  "rows": [
@@ -1670,7 +1670,7 @@
    "registrable_domain_defanged": "tng-giveaway[.]my[.]id",
    "first_seen": 1795106081,
    "last_seen": 1795106081,
-   "state": "validated",
+   "state": "down",
    "target_alias": "Slate E-Wallet",
    "target_sector": "ewallet",
    "vector": "other",
@@ -1678,8 +1678,8 @@
    "registrar": "PT Citraweb Digital Multisolusi (IANA 1)",
    "asn": "AS13335",
    "country": "",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1796947870,
+   "hours_to_takedown": 1374.6,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
