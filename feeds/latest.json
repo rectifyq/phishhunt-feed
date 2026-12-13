@@ -1,7 +1,7 @@
 {
- "generated_at": 1797166810,
+ "generated_at": 1797170410,
  "tlp": "tlp:clear",
- "count": 67,
+ "count": 66,
  "rows": [
   {
    "case_id": "PH-2026-01129",
@@ -1260,26 +1260,6 @@
    "country": "",
    "taken_down_at": 1796947870,
    "hours_to_takedown": 1374.6,
-   "tags_fixed": "",
-   "tlp": "tlp:clear"
-  },
-  {
-   "case_id": "PH-2026-00212",
-   "url_defanged": "hxxps://register[.]nty-my[.]com/my-gov",
-   "url_sha256": "a9e109535ac6f96188c2bb8b188e0d5805ebe53dcc6b189096a7036f1bb79f11",
-   "registrable_domain_defanged": "nty-my[.]com",
-   "first_seen": 1794577750,
-   "last_seen": 1794577750,
-   "state": "down",
-   "target_alias": "",
-   "target_sector": "gov",
-   "vector": "whatsapp",
-   "kit_family": "",
-   "registrar": "Spaceship, Inc.",
-   "asn": "AS13335",
-   "country": "",
-   "taken_down_at": 1795305813,
-   "hours_to_takedown": 929.9,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
