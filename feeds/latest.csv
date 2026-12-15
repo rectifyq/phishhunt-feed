@@ -1,4 +1,5 @@
 case_id,url_defanged,url_sha256,registrable_domain_defanged,first_seen,last_seen,state,target_alias,target_sector,vector,kit_family,registrar,asn,country,taken_down_at,hours_to_takedown,tags_fixed,tlp
+PH-2026-01142,hxxps://claim-touchngo5[.]jhl1ax[.]click/,f52a2b3e785ce41530463837c075acbfb3cd4bd8cc88643e939f4345c5024214,jhl1ax[.]click,1797257662,1797257662,reported,,,other,,"Spaceship, Inc. (IANA 3862)",AS13335,,,,,tlp:clear
 PH-2026-01141,hxxps://claim-touchngo11[.]jhl1ax[.]click/,96232fe6c282ea6a19840850badc4ca22cb2881eba73c156f9d25e2a4e56fe45,jhl1ax[.]click,1797257662,1797257662,validated,,,other,,"Spaceship, Inc. (IANA 3862)",AS13335,,,,,tlp:clear
 PH-2026-01141,hxxps://claim-touchngo4[.]jhl1ax[.]click/,078a1940de4b5e456d1b6215855e742ffb3a7b16ecc97bd823d5a216961e41bd,jhl1ax[.]click,1797257721,1797257721,validated,,,other,,"Spaceship, Inc. (IANA 3862)",AS13335,,,,,tlp:clear
 PH-2026-01141,hxxps://claim-touchngo13[.]jhl1ax[.]click/,8de6cb8ccd1cb3ead4274cd426e96f649d68d55fcc9e10b47fb7305db740b543,jhl1ax[.]click,1797257783,1797257783,validated,,,other,,"Spaceship, Inc. (IANA 3862)",AS13335,,,,,tlp:clear
