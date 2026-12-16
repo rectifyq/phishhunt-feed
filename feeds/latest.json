@@ -1,7 +1,7 @@
 {
- "generated_at": 1797382810,
+ "generated_at": 1797386410,
  "tlp": "tlp:clear",
- "count": 71,
+ "count": 70,
  "rows": [
   {
    "case_id": "PH-2026-01142",
@@ -1098,26 +1098,6 @@
    "registrar": "",
    "asn": "AS199695",
    "country": "ID",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
-   "tags_fixed": "",
-   "tlp": "tlp:clear"
-  },
-  {
-   "case_id": "PH-2026-01042",
-   "url_defanged": "hxxps://www[.]chatingopen[.]cc/",
-   "url_sha256": "0dff1faf1bdb84cd552519582c5c582ae7898afce95a7672972dd7016411de3c",
-   "registrable_domain_defanged": "chatingopen[.]cc",
-   "first_seen": 1794791655,
-   "last_seen": 1794791655,
-   "state": "validated",
-   "target_alias": "",
-   "target_sector": "",
-   "vector": "other",
-   "kit_family": "",
-   "registrar": "Gname.com Pte. Ltd. (IANA 1923)",
-   "asn": "AS979",
-   "country": "US",
    "taken_down_at": "",
    "hours_to_takedown": "",
    "tags_fixed": "",
