@@ -1,5 +1,5 @@
 {
- "generated_at": 1797400810,
+ "generated_at": 1797404410,
  "tlp": "tlp:clear",
  "count": 69,
  "rows": [
@@ -850,7 +850,7 @@
    "registrable_domain_defanged": "semakansara[.]com",
    "first_seen": 1796217758,
    "last_seen": 1796217758,
-   "state": "validated",
+   "state": "down",
    "target_alias": "",
    "target_sector": "",
    "vector": "other",
@@ -858,8 +858,8 @@
    "registrar": "CV. Rumahweb Indonesia (IANA 1675)",
    "asn": "AS141995",
    "country": "SG",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1797400817,
+   "hours_to_takedown": 328.6,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
