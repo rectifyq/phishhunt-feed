@@ -1,7 +1,7 @@
 {
- "generated_at": 1797559210,
+ "generated_at": 1797562810,
  "tlp": "tlp:clear",
- "count": 63,
+ "count": 62,
  "rows": [
   {
    "case_id": "PH-2026-01142",
@@ -1021,26 +1021,6 @@
    "taken_down_at": "",
    "hours_to_takedown": "",
    "tags_fixed": "lure:subsidy misp:sector-government misp:persuasion-authority misp:persuasion-commitment misp:attack-t1583-001 hosting:free-host misp:attack-t1566-003 misp:fake-website",
-   "tlp": "tlp:clear"
-  },
-  {
-   "case_id": "PH-2026-01047",
-   "url_defanged": "hxxps://touch-n-go33[.]dirham[.]click/",
-   "url_sha256": "0f222c61788ca5afe5b18f5d79f008720f75c16ee75d9d225f7a8e108c860a38",
-   "registrable_domain_defanged": "dirham[.]click",
-   "first_seen": 1794969880,
-   "last_seen": 1794969880,
-   "state": "down",
-   "target_alias": "",
-   "target_sector": "",
-   "vector": "qr",
-   "kit_family": "",
-   "registrar": "NameSilo, LLC (IANA 1479)",
-   "asn": "",
-   "country": "",
-   "taken_down_at": 1795068018,
-   "hours_to_takedown": 27.3,
-   "tags_fixed": "",
    "tlp": "tlp:clear"
   },
   {
