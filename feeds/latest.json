@@ -1,7 +1,7 @@
 {
- "generated_at": 1797696010,
+ "generated_at": 1797699610,
  "tlp": "tlp:clear",
- "count": 61,
+ "count": 60,
  "rows": [
   {
    "case_id": "PH-2026-01142",
@@ -1200,26 +1200,6 @@
    "country": "ID",
    "taken_down_at": 1796925710,
    "hours_to_takedown": 1080.2,
-   "tags_fixed": "",
-   "tlp": "tlp:clear"
-  },
-  {
-   "case_id": "PH-2026-00290",
-   "url_defanged": "hxxps://touchngoo[.]tng-giveaway[.]my[.]id/",
-   "url_sha256": "49804b921e7bcc598a3e6a1519640d4c1ced760e28e83a8a0a17638fc6af83e5",
-   "registrable_domain_defanged": "tng-giveaway[.]my[.]id",
-   "first_seen": 1795106081,
-   "last_seen": 1795106081,
-   "state": "down",
-   "target_alias": "Slate E-Wallet",
-   "target_sector": "ewallet",
-   "vector": "other",
-   "kit_family": "",
-   "registrar": "PT Citraweb Digital Multisolusi (IANA 1)",
-   "asn": "AS13335",
-   "country": "",
-   "taken_down_at": 1796947870,
-   "hours_to_takedown": 1374.6,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   }
