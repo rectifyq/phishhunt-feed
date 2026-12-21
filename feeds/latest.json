@@ -1,8 +1,28 @@
 {
- "generated_at": 1797847210,
+ "generated_at": 1797850810,
  "tlp": "tlp:clear",
- "count": 62,
+ "count": 63,
  "rows": [
+  {
+   "case_id": "PH-2026-01145",
+   "url_defanged": "hxxps://pospaid-claim[.]onspace[.]build/",
+   "url_sha256": "7a56fcf88b8c2958eaad2e4417fb9b3a92aef4f560e1a769cae58d32d80fce09",
+   "registrable_domain_defanged": "onspace[.]build",
+   "first_seen": 1797835760,
+   "last_seen": 1797835760,
+   "state": "reported",
+   "target_alias": "",
+   "target_sector": "",
+   "vector": "search",
+   "kit_family": "",
+   "registrar": "",
+   "asn": "AS132203",
+   "country": "US",
+   "taken_down_at": "",
+   "hours_to_takedown": "",
+   "tags_fixed": "",
+   "tlp": "tlp:clear"
+  },
   {
    "case_id": "PH-2026-01142",
    "url_defanged": "hxxps://claim-touchngo5[.]jhl1ax[.]click/",
