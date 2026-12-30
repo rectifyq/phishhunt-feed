@@ -1,8 +1,28 @@
 {
- "generated_at": 1798621210,
+ "generated_at": 1798624810,
  "tlp": "tlp:clear",
- "count": 71,
+ "count": 72,
  "rows": [
+  {
+   "case_id": "PH-2026-01154",
+   "url_defanged": "hxxps://hotlink-claim[.]vercel[.]app/online-banking.html",
+   "url_sha256": "4251ebd1e7803103df2107c36a07cc0aeb4721424bb3db607cd1a6c802356fdf",
+   "registrable_domain_defanged": "hotlink-claim[.]vercel[.]app",
+   "first_seen": 1798617705,
+   "last_seen": 1798617705,
+   "state": "validated",
+   "target_alias": "",
+   "target_sector": "",
+   "vector": "other",
+   "kit_family": "",
+   "registrar": "",
+   "asn": "AS16509",
+   "country": "US",
+   "taken_down_at": "",
+   "hours_to_takedown": "",
+   "tags_fixed": "",
+   "tlp": "tlp:clear"
+  },
   {
    "case_id": "PH-2026-01150",
    "url_defanged": "hxxps://tng-pocket-claim[.]vxm-my[.]com/",
