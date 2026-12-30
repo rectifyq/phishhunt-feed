@@ -1,5 +1,5 @@
 {
- "generated_at": 1798657210,
+ "generated_at": 1798660810,
  "tlp": "tlp:clear",
  "count": 72,
  "rows": [
@@ -10,7 +10,7 @@
    "registrable_domain_defanged": "hotlink-claim[.]vercel[.]app",
    "first_seen": 1798617705,
    "last_seen": 1798617705,
-   "state": "validated",
+   "state": "enriched",
    "target_alias": "",
    "target_sector": "",
    "vector": "other",
