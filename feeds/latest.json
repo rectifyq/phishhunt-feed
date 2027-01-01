@@ -1,7 +1,7 @@
 {
- "generated_at": 1798808410,
+ "generated_at": 1798812010,
  "tlp": "tlp:clear",
- "count": 63,
+ "count": 62,
  "rows": [
   {
    "case_id": "PH-2026-01154",
@@ -1140,26 +1140,6 @@
    "country": "SG",
    "taken_down_at": 1796364047,
    "hours_to_takedown": 27.8,
-   "tags_fixed": "",
-   "tlp": "tlp:clear"
-  },
-  {
-   "case_id": "PH-2026-01065",
-   "url_defanged": "hxxps://semakansara[.]com/",
-   "url_sha256": "fb5ea9c5c3449bf08ab31133abc0000cf6170106ec84de982c8aa58232c48096",
-   "registrable_domain_defanged": "semakansara[.]com",
-   "first_seen": 1796217758,
-   "last_seen": 1796217758,
-   "state": "down",
-   "target_alias": "",
-   "target_sector": "",
-   "vector": "other",
-   "kit_family": "",
-   "registrar": "CV. Rumahweb Indonesia (IANA 1675)",
-   "asn": "AS141995",
-   "country": "SG",
-   "taken_down_at": 1797400817,
-   "hours_to_takedown": 328.6,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
