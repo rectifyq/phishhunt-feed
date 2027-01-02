@@ -1,5 +1,5 @@
 {
- "generated_at": 1798891210,
+ "generated_at": 1798894810,
  "tlp": "tlp:clear",
  "count": 59,
  "rows": [
@@ -30,7 +30,7 @@
    "registrable_domain_defanged": "paidku[.]com",
    "first_seen": 1798593900,
    "last_seen": 1798593900,
-   "state": "reported",
+   "state": "down",
    "target_alias": "Bronze Telco",
    "target_sector": "telco",
    "vector": "",
@@ -38,8 +38,8 @@
    "registrar": "DomainRegistry.com LLC (IANA 128)",
    "asn": "AS16509",
    "country": "US",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1798891259,
+   "hours_to_takedown": 82.6,
    "tags_fixed": "hosting:cdn-fronted sector:telco misp:sector-telecoms misp:attack-t1656 misp:persuasion-authority misp:attack-t1583-001 misp:fake-website misp:attack-t1056-003 lure:reward-claim",
    "tlp": "tlp:clear"
   },
@@ -50,7 +50,7 @@
    "registrable_domain_defanged": "paidku[.]com",
    "first_seen": 1798594929,
    "last_seen": 1798594929,
-   "state": "reported",
+   "state": "down",
    "target_alias": "Bronze Telco",
    "target_sector": "telco",
    "vector": "",
@@ -58,8 +58,8 @@
    "registrar": "DomainRegistry.com LLC (IANA 128)",
    "asn": "AS16509",
    "country": "US",
-   "taken_down_at": "",
-   "hours_to_takedown": "",
+   "taken_down_at": 1798891259,
+   "hours_to_takedown": 82.6,
    "tags_fixed": "hosting:cdn-fronted sector:telco misp:sector-telecoms misp:attack-t1656 misp:persuasion-authority misp:attack-t1583-001 misp:fake-website misp:attack-t1056-003 lure:reward-claim",
    "tlp": "tlp:clear"
   },
