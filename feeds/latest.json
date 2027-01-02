@@ -1,7 +1,7 @@
 {
- "generated_at": 1798855210,
+ "generated_at": 1798858810,
  "tlp": "tlp:clear",
- "count": 62,
+ "count": 61,
  "rows": [
   {
    "case_id": "PH-2026-01154",
@@ -1120,26 +1120,6 @@
    "country": "",
    "taken_down_at": 1796450423,
    "hours_to_takedown": 38.2,
-   "tags_fixed": "",
-   "tlp": "tlp:clear"
-  },
-  {
-   "case_id": "PH-2026-01066",
-   "url_defanged": "hxxps://mail[.]strfasa2semak[.]com/",
-   "url_sha256": "ea80c5596d156132a9108730a5f34c01f2ccdba73d943e1ca038dcf155967768",
-   "registrable_domain_defanged": "strfasa2semak[.]com",
-   "first_seen": 1796264135,
-   "last_seen": 1796264135,
-   "state": "down",
-   "target_alias": "",
-   "target_sector": "",
-   "vector": "other",
-   "kit_family": "",
-   "registrar": "CV. Jogjacamp (IANA 1478)",
-   "asn": "AS141995",
-   "country": "SG",
-   "taken_down_at": 1796364047,
-   "hours_to_takedown": 27.8,
    "tags_fixed": "",
    "tlp": "tlp:clear"
   },
